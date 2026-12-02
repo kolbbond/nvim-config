@@ -28,7 +28,7 @@ lua/
     autoreload.lua          # Reload buffers on out-of-band disk writes
   plugins/                  # lazy.nvim specs, imported by lua/plugins/init.lua
     core.lua debug.lua lsp.lua repl.lua themes.lua tools.lua ui.lua
-    tmux.lua claude.lua
+    tmux.lua claude.lua notes.lua
 after/plugin/               # Per-plugin runtime config (~28 files)
   lsp.lua                   # Native vim.lsp.config/enable; Mason installs servers
   cmp.lua                   # Completion via blink.cmp (+ copilot source)
@@ -90,6 +90,7 @@ without complaint.
 - `<leader>af` - clang-format current buffer (C/C++)
 - `<leader>lr` - Restart LSP (`:lsp restart`, nvim 0.12 core command)
 - `<leader>cfp` - Copy current file path
+- `<leader>o*` - Obsidian vaults (`lua/plugins/notes.lua`): `oo` switch, `os` grep, `ot` today, `ob` backlinks, `oa` open in app
 - `<leader>sl` - Send line to Python REPL
 - `<leader>mf` - Run entire MATLAB file
 - `<leader>rr` - Run MATLAB section/cell

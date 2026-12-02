@@ -8,5 +8,6 @@ return {
     { import = "plugins.debug" },
     { import = "plugins.repl" },
     { import = "plugins.tools" },
+    { import = "plugins.notes" },
     { import = "plugins.themes" },
 }

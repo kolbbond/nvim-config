@@ -67,6 +67,14 @@ vim.lsp.config("lua_ls", {
     },
 })
 
+vim.lsp.config("marksman", {
+    -- obsidian-ls owns vault notes; both would duplicate [[ completion + gd
+    root_dir = function(bufnr, on_dir)
+        if vim.fs.root(bufnr, ".obsidian") then return end
+        on_dir(vim.fs.root(bufnr, { ".marksman.toml", ".git" }) or vim.fs.dirname(vim.api.nvim_buf_get_name(bufnr)))
+    end,
+})
+
 vim.lsp.enable(servers)
 
 vim.diagnostic.config({
