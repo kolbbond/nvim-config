@@ -8,6 +8,7 @@ Personal Neovim configuration focused on C/C++ development with CMake, Python/MA
 
 ## Key Commands
 
+- `scripts/setup.sh` - New-box / upgrade: latest nvim (to `~/.local/opt`, old kept as `.old`), tree-sitter CLI, pynvim (only if MATLAB is installed), lazy restore, Mason extras, treesitter parsers. Idempotent.
 - `:Lazy` - Plugin manager UI; `:Lazy sync` to install/update, `:Lazy check` for updates
 - `:Mason` - Manage LSP servers (clangd, pylsp, lua_ls, matlab_ls)
 - `:MatlabLaunchServer` - Launch MATLAB REPL

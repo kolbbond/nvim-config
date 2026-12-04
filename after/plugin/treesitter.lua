@@ -8,6 +8,7 @@ local ensure = {
     'python', 'markdown', 'markdown_inline', 'yaml', 'html', 'bash',
     'json', 'toml',
 }
+vim.g.ts_ensure = ensure -- scripts/ts-sync.lua waits on these
 
 -- get_installed() scans the parser dir; memoize and only rescan on a miss so
 -- async installs still get picked up
